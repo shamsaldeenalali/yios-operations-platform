@@ -1,5 +1,5 @@
 # YIOS — Internal Operations Platform
-
+[![YIOS Operations Tests](https://github.com/shamsaldeenalali/yios-operations-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/shamsaldeenalali/yios-operations-platform/actions/workflows/tests.yml)
 **Business Systems Analysis | Role-Based Access Control | Application Support**
 
 A sanitized case study of my work designing and maintaining an internal operations platform for a travel services company. The original system uses WordPress and PHP and serves more than 10 internal users. This repository contains an independent JavaScript simulation of selected access-control and ticketing rules, not production source code.
